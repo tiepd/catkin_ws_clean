@@ -1,0 +1,11 @@
+<launch>
+  <!-- Load URDF vào robot_description -->
+  <param name="robot_description" command="cat $(find my_robot)/urdf/ASSEM_ROBOT_Udrf_MAIN_lidar.urdf"/>
+
+  <!-- Publish TF từ URDF -->
+  <node name="state_publisher" pkg="robot_state_publisher" type="robot_state_publisher"/>
+
+  <!-- GUI để xem model -->
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find my_robot)/urdf/urdf.rviz"/>
+</launch>
+

@@ -1,0 +1,32 @@
+<launch>
+  <!-- Export model (burger / waffle / waffle_pi) -->
+  <arg name="model" default="$(env TURTLEBOT3_MODEL)" />
+
+  <!-- World file -->
+  <arg name="world_file" default="$(find assem_robot_description_tiepdb)/worlds/Main_SLAM_World.world"/>
+
+  <!-- Load world with Gazebo -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world_file)"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="true"/>
+    <arg name="headless" value="false"/>
+  </include>
+
+  <!-- Spawn TurtleBot3 -->
+  <param name="robot_description"
+         command="$(find xacro)/xacro '$(find turtlebot3_description)/urdf/turtlebot3_$(arg model).urdf.xacro'" />
+
+  <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3" output="screen"
+        args="-urdf -param robot_description -model tb3 -x 0 -y 0 -z 0.1" />
+	<!-- Static transform từ base_link đến lidar_Link -->
+	<node pkg="tf" type="static_transform_publisher" name="lidar_tf_pub"
+	      args="0 0 0 0 0 0 base_link lidar_Link 100" />
+
+  <!-- Run SLAM (gmapping) -->
+  <include file="$(find turtlebot3_slam)/launch/turtlebot3_slam.launch">
+    <arg name="slam_methods" value="gmapping"/>
+  </include>
+</launch>
+

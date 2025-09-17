@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="ASSEM_ROBOT_Udrf_1002ms">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.000296803911602861 -0.000123348119083988 0.439556263312786"
+        rpy="0 0 0" />
+      <mass
+        value="34.9438088419673" />
+      <inertia
+        ixx="1.13182587955102"
+        ixy="5.18220659913501E-07"
+        ixz="-0.00237607767188107"
+        iyy="1.13111917311071"
+        iyz="-8.38473706042399E-06"
+        izz="0.853370502294037" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Left_wheel">
+    <inertial>
+      <origin
+        xyz="-1.49880108324396E-15 -7.7715611723761E-16 -0.0193773816287235"
+        rpy="0 0 0" />
+      <mass
+        value="0.75605119391626" />
+      <inertia
+        ixx="0.00273384836152737"
+        ixy="-1.99419917092681E-17"
+        ixz="1.23264550264624E-17"
+        iyy="0.00273384836152736"
+        iyz="-5.06907693380473E-18"
+        izz="0.00519609845379491" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/Left_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.745098039215686 0.745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/Left_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="leftwheel"
+    type="continuous">
+    <origin
+      xyz="0 0.31709 0.0029987"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Left_wheel" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      effort="10"
+      velocity="100" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="Right_wheel">
+    <inertial>
+      <origin
+        xyz="-2.88657986402541E-15 -8.32667268468867E-16 0.0193773816287195"
+        rpy="0 0 0" />
+      <mass
+        value="0.756051193916261" />
+      <inertia
+        ixx="0.00273384836152737"
+        ixy="2.03217697963162E-17"
+        ixz="1.25046979803199E-17"
+        iyy="0.00273384836152736"
+        iyz="4.90813459034544E-18"
+        izz="0.0051960984537949" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/Right_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.745098039215686 0.745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/Right_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rightwheel"
+    type="continuous">
+    <origin
+      xyz="0 -0.317105551327146 0.00299874999999866"
+      rpy="-1.5707963267949 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Right_wheel" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="10"
+      velocity="100" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="FL_castor">
+    <inertial>
+      <origin
+        xyz="-0.00295658970697715 1.62785720722591E-05 -0.0483459579693494"
+        rpy="0 0 0" />
+      <mass
+        value="0.117255647191652" />
+      <inertia
+        ixx="7.9555862276382E-05"
+        ixy="9.07810088196081E-09"
+        ixz="-2.34490034391263E-05"
+        iyy="0.000108076419827436"
+        iyz="-2.01619446545055E-08"
+        izz="6.75194274985759E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/FL_castor.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/FL_castor.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="flcastor"
+    type="continuous">
+    <origin
+      xyz="0.21 0.24999 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FL_castor" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="5"
+      velocity="66" />
+  </joint>
+  <link
+    name="FR_castor">
+    <inertial>
+      <origin
+        xyz="-0.00295658970697632 0.000579462735891156 -0.048345957969349"
+        rpy="0 0 0" />
+      <mass
+        value="0.117255647191654" />
+      <inertia
+        ixx="7.95558622763852E-05"
+        ixy="9.07810088177888E-09"
+        ixz="-2.34490034391274E-05"
+        iyy="0.000108076419827439"
+        iyz="-2.01619446551134E-08"
+        izz="6.75194274985775E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/FR_castor.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/FR_castor.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FRcastor"
+    type="continuous">
+    <origin
+      xyz="0.21 -0.2506 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FR_castor" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="5"
+      velocity="66" />
+  </joint>
+  <link
+    name="RL_wheel">
+    <inertial>
+      <origin
+        xyz="-0.00295658970639368 1.62785730960513E-05 -0.0483459579699413"
+        rpy="0 0 0" />
+      <mass
+        value="0.117255647184718" />
+      <inertia
+        ixx="7.95558622733662E-05"
+        ixy="9.07810211497867E-09"
+        ixz="-2.34490034398526E-05"
+        iyy="0.000108076419825935"
+        iyz="-2.01619459743785E-08"
+        izz="6.75194274956735E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/RL_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/RL_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RLwheel"
+    type="continuous">
+    <origin
+      xyz="-0.21 0.24999 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="RL_wheel" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="5"
+      velocity="55" />
+  </joint>
+  <link
+    name="RR_wheel">
+    <inertial>
+      <origin
+        xyz="-0.00295658970638521 -1.6280355851106E-05 -0.0483459579699301"
+        rpy="0 0 0" />
+      <mass
+        value="0.117255647184718" />
+      <inertia
+        ixx="7.9555862273365E-05"
+        ixy="9.07810211370367E-09"
+        ixz="-2.34490034398525E-05"
+        iyy="0.000108076419825935"
+        iyz="-2.01619459770189E-08"
+        izz="6.75194274956731E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/RR_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ASSEM_ROBOT_Udrf_1002ms/meshes/RR_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RRwheel"
+    type="continuous">
+    <origin
+      xyz="-0.21 -0.25001 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="RR_wheel" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="5"
+      velocity="44" />
+  </joint>
+</robot>

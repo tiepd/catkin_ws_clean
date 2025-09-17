@@ -1,0 +1,14 @@
+digraph G {
+"base_link" -> "lidar_Link"[label="Broadcaster: /laser_tf_pub\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 541.281 sec old)\nBuffer length: 0.000 sec\n"];
+"odom" -> "base_link"[label="Broadcaster: /gazebo\nAverage rate: 53.333 Hz\nMost recent transform: 541.274 ( 0.007 sec old)\nBuffer length: 0.300 sec\n"];
+"base_link" -> "FR_castor"[label="Broadcaster: /state_publisher\nAverage rate: 13.333 Hz\nMost recent transform: 541.274 ( 0.007 sec old)\nBuffer length: 0.300 sec\n"];
+"base_link" -> "RL_wheel"[label="Broadcaster: /state_publisher\nAverage rate: 13.333 Hz\nMost recent transform: 541.274 ( 0.007 sec old)\nBuffer length: 0.300 sec\n"];
+"base_link" -> "RR_wheel"[label="Broadcaster: /state_publisher\nAverage rate: 13.333 Hz\nMost recent transform: 541.274 ( 0.007 sec old)\nBuffer length: 0.300 sec\n"];
+"base_link" -> "FL_castor"[label="Broadcaster: /state_publisher\nAverage rate: 13.333 Hz\nMost recent transform: 541.274 ( 0.007 sec old)\nBuffer length: 0.300 sec\n"];
+"base_link" -> "Left_wheel"[label="Broadcaster: /state_publisher\nAverage rate: 13.333 Hz\nMost recent transform: 541.274 ( 0.007 sec old)\nBuffer length: 0.300 sec\n"];
+"base_link" -> "Right_wheel"[label="Broadcaster: /state_publisher\nAverage rate: 13.333 Hz\nMost recent transform: 541.274 ( 0.007 sec old)\nBuffer length: 0.300 sec\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 541.281"[ shape=plaintext ] ;
+ }->"odom";
+}

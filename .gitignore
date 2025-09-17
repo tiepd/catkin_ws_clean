@@ -1,0 +1,9 @@
+/build/
+/devel/
+/logs/
+/*.log
+/build_isolated/
+/devel_isolated/
+/*.pyc
+__pycache__/
+/*.swp

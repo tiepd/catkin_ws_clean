@@ -1,0 +1,20 @@
+<launch>
+  <param name="use_sim_time" value="true"/>
+  
+  <!-- Include Gazebo -->
+  <include file="$(find assem_robot_description_tiepdb)/launch/gazebo.launch" />
+
+  <!-- Run slam_gmapping node -->
+  <node pkg="gmapping" type="slam_gmapping" name="slam_gmapping" output="screen">
+    <param name="base_frame" value="base_link" />
+    <param name="odom_frame" value="odom" />
+    <param name="map_update_interval" value="5.0" />
+    <param name="maxUrange" value="8.0" />
+    <param name="sigma" value="0.05" />
+    <!-- thêm param theo cấu hình của bạn -->
+  </node>
+
+  <!-- Run RViz -->
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find my_robot)/urdf/urdf.rviz" />
+</launch>
+

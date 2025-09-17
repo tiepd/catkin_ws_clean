@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="assem_robot_description_tiepdb">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.00020541569268534 -0.000123415326715004 0.439680309925451"
+        rpy="0 0 0" />
+      <mass
+        value="34.9317766747257" />
+      <inertia
+        ixx="1.13182366525168"
+        ixy="5.52096066497597E-07"
+        ixz="-0.00237608251815901"
+        iyy="1.13111703414097"
+        iyz="-8.38892702106581E-06"
+        izz="0.853366624239706" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Left_wheel">
+    <inertial>
+      <origin
+        xyz="0 -8.32667268468867E-16 -0.0193773816287233"
+        rpy="0 0 0" />
+      <mass
+        value="0.75605119391626" />
+      <inertia
+        ixx="0.00273384836152737"
+        ixy="-1.99240550570109E-17"
+        ixz="1.23587860219108E-17"
+        iyy="0.00273384836152736"
+        iyz="-5.05293522282029E-18"
+        izz="0.00519609845379491" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/Left_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.745098039215686 0.745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/Left_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="leftwheel"
+    type="continuous">
+    <origin
+      xyz="0 0.317092048672851 0.00299874999999866"
+      rpy="-1.5707963267949 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Left_wheel" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      effort="10"
+      velocity="100" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="Right_wheel">
+    <inertial>
+      <origin
+        xyz="-1.33226762955019E-15 -8.32667268468867E-16 0.0193773816287197"
+        rpy="0 0 0" />
+      <mass
+        value="0.756051193916261" />
+      <inertia
+        ixx="0.00273384836152737"
+        ixy="2.0308395562125E-17"
+        ixz="1.25191981548759E-17"
+        iyy="0.00273384836152736"
+        iyz="5.07266739499332E-18"
+        izz="0.0051960984537949" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/Right_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.745098039215686 0.745098039215686 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/Right_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rightwheel"
+    type="continuous">
+    <origin
+      xyz="0 -0.317105551327146 0.00299874999999866"
+      rpy="-1.5707963267949 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Right_wheel" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="10"
+      velocity="100" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="FL_castor">
+    <inertial>
+      <origin
+        xyz="-0.00295658970697532 1.62785843283997E-05 -0.048345957969349"
+        rpy="0 0 0" />
+      <mass
+        value="0.117255647191655" />
+      <inertia
+        ixx="7.95558622763843E-05"
+        ixy="9.07810088236882E-09"
+        ixz="-2.34490034391269E-05"
+        iyy="0.000108076419827438"
+        iyz="-2.01619446539585E-08"
+        izz="6.75194274985771E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/FL_castor.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/FL_castor.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="flcastor"
+    type="continuous">
+    <origin
+      xyz="0.21 0.249993248672855 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FL_castor" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="5"
+      velocity="5" />
+  </joint>
+  <link
+    name="FR_castor">
+    <inertial>
+      <origin
+        xyz="-0.00295658970697638 0.000579462735891156 -0.048345957969349"
+        rpy="0 0 0" />
+      <mass
+        value="0.117255647191654" />
+      <inertia
+        ixx="7.95558622763851E-05"
+        ixy="9.07810088178012E-09"
+        ixz="-2.34490034391274E-05"
+        iyy="0.000108076419827439"
+        iyz="-2.01619446551116E-08"
+        izz="6.75194274985775E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/FR_castor.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/FR_castor.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FRcastor"
+    type="continuous">
+    <origin
+      xyz="0.21 -0.250602494419914 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FR_castor" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="5"
+      velocity="5" />
+  </joint>
+  <link
+    name="RL_wheel">
+    <inertial>
+      <origin
+        xyz="-0.0029565897063919 1.62785853526359E-05 -0.0483459579699413"
+        rpy="0 0 0" />
+      <mass
+        value="0.117255647184716" />
+      <inertia
+        ixx="7.95558622733646E-05"
+        ixy="9.07810211511934E-09"
+        ixz="-2.34490034398524E-05"
+        iyy="0.000108076419825934"
+        iyz="-2.01619459738493E-08"
+        izz="6.75194274956725E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/RL_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/RL_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RLwheel"
+    type="continuous">
+    <origin
+      xyz="-0.21 0.249993248672855 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="RL_wheel" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="5"
+      velocity="5" />
+  </joint>
+  <link
+    name="RR_wheel">
+    <inertial>
+      <origin
+        xyz="-0.00295658970638509 -1.62803558517721E-05 -0.0483459579699304"
+        rpy="0 0 0" />
+      <mass
+        value="0.117255647184716" />
+      <inertia
+        ixx="7.95558622733639E-05"
+        ixy="9.07810211467039E-09"
+        ixz="-2.34490034398525E-05"
+        iyy="0.000108076419825934"
+        iyz="-2.01619459740807E-08"
+        izz="6.75194274956727E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/RR_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/RR_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="RRwheel"
+    type="continuous">
+    <origin
+      xyz="-0.21 -0.250006751327145 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="RR_wheel" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      effort="5"
+      velocity="5" />
+  </joint>
+  <link
+    name="lidar_Link">
+    <inertial>
+      <origin
+        xyz="9.81091122044253E-05 0.0233757434737225 4.17639872755116E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.0120321672402309" />
+      <inertia
+        ixx="2.2142993418462E-06"
+        ixy="-4.84627792196655E-09"
+        ixz="-3.38754064702522E-08"
+        iyy="3.8780543304677E-06"
+        iyz="-4.18996135209978E-09"
+        izz="2.13896973561626E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/lidar_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assem_robot_description_tiepdb/meshes/lidar_Link.STL" />
+      </geometry>
+    </collision>
+    <gazebo>
+      <sensor type="ray" name="laser_sensor">
+        <pose>0 0 0 0 0 0</pose>
+        <visualize>true</visualize>
+        <update_rate>30</update_rate>
+        <ray>
+          <scan>
+            <horizontal>
+              <samples>720</samples>
+              <resolution>1</resolution>
+              <min_angle>-1.5708</min_angle>
+              <max_angle>1.5708</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.1</min>
+            <max>10.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </ray>
+        <plugin name="gazebo_ros_laser_controller" filename="libgazebo_ros_ray_sensor.so">
+          <topicName>/scan</topicName>
+          <frameName>lidar_Link</frameName>
+        </plugin>
+      </sensor>
+    </gazebo>
+  </link>
+  <joint
+    name="Lidarlink"
+    type="fixed">
+    <origin
+      xyz="0.265516886448022 3.00050519425055E-05 0.102799997"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lidar_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+
+</robot>
